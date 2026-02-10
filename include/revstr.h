@@ -1,1 +1,1 @@
-char *rev_str(char *str);
+char *rev_str(char *str, char *res);
