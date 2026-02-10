@@ -1,0 +1,1 @@
+char *rev_str(char *str);
